@@ -32,8 +32,8 @@
 
 ### 📈 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=radical)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=radical)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Nitin369-star&show_icons=true&theme=radical)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Nitin369-star&layout=compact&theme=radical)
 
 ---
 
@@ -44,17 +44,26 @@
 - **Fake Review Detector:** Sentiment analysis, audio transcription, dynamic suspicion scoring.
 
 ---
-
-### 💬 Reach Out
-
-- 📧 your.email@domain.com
-- [LinkedIn](your-linkedin-profile)
-- [Discord](your-discord-id)
-- [LeetCode](your-leetcode-profile)                                                                                 <img src="https://media1.tenor.com/m/vgS3-AbN_cEAAAAC/naruto-uzumaki-anime.gif" width="300"/>
-
-- [GitHub](your-github-profile)
-
----
+<table>
+  <tr>
+    <td>
+      <!-- This section contains your contact buttons/links (Markdown supported) -->
+      <a href="taradevi246810@gmail.com">
+        <img src="https://img.shields.io/badge/taradevi246810@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white">
+      </a>
+      <a href="https://www.linkedin.com/in/nitinnegi369/">
+        <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
+      </a>
+      <br>
+      <a href="https://leetcode.com/u/nitinnegi369/">
+        <img src="https://img.shields.io/badge/LEETCODE-FFA116?style=for-the-badge&logo=leetcode&logoColor=white">
+      </a>
+    </td>
+    <td>
+      <img src="https://media1.tenor.com/m/vgS3-AbN_cEAAAAC/naruto-uzumaki-anime.gif" alt="Naruto GIF" width="250" />
+    </td>
+  </tr>
+</table>
 
 ### ✨ Fun Fact
 
