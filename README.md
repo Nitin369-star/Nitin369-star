@@ -49,7 +49,7 @@
     <td>
       <!-- This section contains your contact buttons/links (Markdown supported) -->
       <a href="taradevi246810@gmail.com">
-        <img src="https://img.shields.io/badge/taradevi246810@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white">
+        <img src="https://img.shields.io/badge/gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white">
       </a>
       <a href="https://www.linkedin.com/in/nitinnegi369/">
         <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
