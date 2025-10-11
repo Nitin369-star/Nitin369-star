@@ -71,11 +71,7 @@ _"Late-night code, strong coffee, and the next breakthrough—every bug is a les
 
 ---
 
-Feel free to edit and personalize the content. Replace placeholders with your actual profile information, contact details, and add more badges/logos matching your style and projects.
 
-Let me know if you'd like the markdown with additional personalization (profile image, custom banners, career goals, etc.) or a direct .md file download!Here is a custom starter template for your GitHub README.md. It highlights your DTU background, skills, and current projects, with areas to include stats, tech stack, and contact links.
-
----
 
 
 
