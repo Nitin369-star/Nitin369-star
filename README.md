@@ -96,6 +96,9 @@
       <a href="https://leetcode.com/u/nitinnegi369/">
         <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
       </a>
+      <a href="https://matiks.com/profile/nitinnegi10">
+        <img src="https://img.shields.io/badge/Matiks-7C3AED?style=for-the-badge&logo=gamepad&logoColor=white" />
+      </a>
       <a href="https://www.instagram.com/negi.cpp/">
         <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
       </a>
@@ -103,6 +106,8 @@
     <td>
       <img src="https://media1.tenor.com/m/vgS3-AbN_cEAAAAC/naruto-uzumaki-anime.gif" alt="Naruto GIF" width="250" />
     </td>
+    <img src="https://media.tenor.com/2roX3uxz_68AAAAC/cat-cute.gif"
+     alt="Cute cat playing with a butterfly" width="250" />
   </tr>
 </table>
 
