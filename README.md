@@ -70,6 +70,113 @@
 _"Late-night code, strong coffee, and the next breakthrough—every bug is a lesson."_
 
 ---
+<!-- Header Banner -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:3b1d5e,100:0d1117&height=180&section=header&text=NITIN%20NEGI&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI/ML%20Developer%20%E2%80%A2%20Web%20Developer%20%E2%80%A2%20DSA%20Enthusiast&descAlignY=58&descSize=16" width="100%" />
+</div>
+
+<p align="center">
+  Computer Science Undergraduate @ <b>Delhi Technological University (DTU)</b><br/>
+  Building end-to-end ML systems, computer vision models &amp; full-stack apps
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Nitin369-star&label=Profile%20views&color=7c3aed&style=flat-square" alt="Profile views" />
+</p>
+
+---
+
+### <div align="center">✦ about me ✦</div>
+
+<div align="center">
+
+- 🎓 CS undergraduate at **Delhi Technological University (DTU)**, focused on **ML, Computer Vision &amp; Distributed Systems**
+- 🏆 Active in **competitive programming** (LeetCode, Codeforces, CodeChef) &amp; hackathons (**Smart India Hackathon 2025**)
+- 🚀 Built &amp; deployed projects spanning **railway optimization, medical image classification &amp; fake review detection**
+- ⚙️ Comfortable taking models from **Jupyter → FastAPI / Streamlit → Docker &amp; Cloud**
+
+</div>
+
+---
+
+### <div align="center">✦ toolbox ✦</div>
+
+<div align="center">
+
+**Languages &amp; Core**<br/>
+<img src="https://skillicons.dev/icons?i=python,cpp,c,js,mysql&theme=dark" />
+
+**AI / ML &amp; Backend**<br/>
+<img src="https://skillicons.dev/icons?i=tensorflow,sklearn,fastapi,nodejs,mongodb,firebase&theme=dark" />
+
+**Tools &amp; Deployment**<br/>
+<img src="https://skillicons.dev/icons?i=docker,git,github,vscode&theme=dark" />
+
+<br/>
+
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+
+</div>
+
+---
+
+### <div align="center">✦ featured projects ✦</div>
+
+- **Railway Optimization (SIH 2025)** — Random Forest pipeline for conflict detection and real-time retraining.
+- **Medical Image Classification** — Multi-class TensorFlow system deployed with FastAPI &amp; Streamlit.
+- **Fake Review Detector** — Sentiment analysis, audio transcription &amp; dynamic suspicion scoring ([repo](https://github.com/Nitin369-star/fake-review-detector)).
+
+---
+
+### <div align="center">✦ activity ✦</div>
+
+<div align="center">
+  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Nitin369-star&theme=tokyonight&hide_border=true&background=0d1117&ring=7c3aed&fire=a78bfa&currStreakLabel=a78bfa" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nitin369-star&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Nitin369-star&theme=tokyo-night&bg_color=0d1117&color=a78bfa&line=7c3aed&point=ffffff&area=true&hide_border=true" width="95%" />
+</div>
+
+---
+
+### <div align="center">✦ say hello ✦</div>
+
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center" valign="middle">
+      <a href="mailto:taradevi246810@gmail.com">
+        <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+      </a>
+      <a href="https://www.linkedin.com/in/nitinnegi369/">
+        <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+      </a>
+      <a href="https://leetcode.com/u/nitinnegi369/">
+        <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+      </a>
+      <a href="https://www.instagram.com/negi.cpp/">
+        <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+      </a>
+    </td>
+    <td align="center" valign="middle">
+      <img src="./assets/naruto.png" width="220" alt="Naruto" />
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<i>"Late-night code, strong coffee, and the next breakthrough—every bug is a lesson."</i>
+
+</div>
 
 
 
