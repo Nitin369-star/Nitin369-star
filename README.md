@@ -106,8 +106,8 @@
     <td>
       <img src="https://media1.tenor.com/m/vgS3-AbN_cEAAAAC/naruto-uzumaki-anime.gif" alt="Naruto GIF" width="250" />
     </td>
-    <img src="https://media.tenor.com/2roX3uxz_68AAAAC/cat-cute.gif"
-     alt="Cute cat playing with a butterfly" width="250" />
+    <img src="https://media.tenor.com/REPLACE-WITH-GIF-URL"
+     alt="Kakashi Hatake Anime GIF" width="250" />
   </tr>
 </table>
 
