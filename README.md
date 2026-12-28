@@ -278,9 +278,8 @@ _"Late-night code, strong coffee, and the next breakthrough—every bug is a les
         <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
       </a>
     </td>
-    <td align="center" valign="middle">
-      <!-- Replace src with your uploaded file path (e.g. ./assets/naruto.png) or your old image URL -->
-      <img src="https://raw.githubusercontent.com/Nitin369-star/Nitin369-star/main/assets/naruto.png" width="220" alt="Naruto" />
+    <td>
+      <img src="https://media1.tenor.com/m/vgS3-AbN_cEAAAAC/naruto-uzumaki-anime.gif" alt="Naruto GIF" width="250" />
     </td>
   </tr>
 </table>
