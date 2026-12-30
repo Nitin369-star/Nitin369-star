@@ -24,10 +24,10 @@
 
 <div align="center">
 
-- 🎓 CS undergraduate at **Delhi Technological University (DTU)**, focused on **ML, Computer Vision &amp; Distributed Systems**
-- 🏆 Active in **competitive programming** (LeetCode, Codeforces, CodeChef) &amp; hackathons (**Smart India Hackathon 2025**)
-- 🚀 Built &amp; deployed projects spanning **railway optimization, medical image classification &amp; fake review detection**
-- ⚙️ Comfortable taking models from **Jupyter → FastAPI / Streamlit → Docker &amp; Cloud**
+-  CS undergraduate at **Delhi Technological University (DTU)**, focused on **ML, Computer Vision &amp; Distributed Systems**
+-  Active in **competitive programming** (LeetCode, Codeforces, CodeChef) &amp; hackathons (**Smart India Hackathon 2025**)
+-  Built &amp; deployed projects spanning **railway optimization, medical image classification &amp; fake review detection**
+-  Comfortable taking models from **Jupyter → FastAPI / Streamlit → Docker &amp; Cloud**
 
 </div>
 
