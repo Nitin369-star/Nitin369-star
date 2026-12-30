@@ -25,7 +25,7 @@
 <div align="center">
 
 -  CS undergraduate at **Delhi Technological University (DTU)**, focused on **ML, Computer Vision &amp; Distributed Systems**
--  Active in **competitive programming** (LeetCode, Codeforces, CodeChef) &amp; hackathons (**Smart India Hackathon 2025**)
+-  Active in **competitive programming** (LeetCode, Codeforces, CodeChef) &amp; hackathons
 -  Built &amp; deployed projects spanning **railway optimization, medical image classification &amp; fake review detection**
 -  Comfortable taking models from **Jupyter → FastAPI / Streamlit → Docker &amp; Cloud**
 
@@ -59,7 +59,7 @@
 
 ### <div align="center">✦ featured projects ✦</div>
 
-- **Railway Optimization (SIH 2025)** — Random Forest pipeline for conflict detection and real-time retraining.
+- **Railway Optimization ** — Random Forest pipeline for conflict detection and real-time retraining.
 - **Medical Image Classification** — Multi-class TensorFlow system deployed with FastAPI &amp; Streamlit.
 - **Fake Review Detector** — Sentiment analysis, audio transcription &amp; dynamic suspicion scoring ([repo](https://github.com/Nitin369-star/fake-review-detector)).
 
